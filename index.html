@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lord of the Mysteries — Wiki Completa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🕯️ Lord of the Mysteries</h1>
+    <p class="subtitle">Wiki completa do universo do Louco</p>
+    <nav>
+      <button class="nav-btn active" data-section="home">Início</button>
+      <button class="nav-btn" data-section="characters">Personagens</button>
+      <button class="nav-btn" data-section="pathways">22 Trilhas</button>
+      <button class="nav-btn" data-section="deities">Divindades</button>
+      <button class="nav-btn" data-section="outer">Anjos Exteriores</button>
+      <button class="nav-btn" data-section="organizations">Organizações</button>
+      <button class="nav-btn" data-section="glossary">Glossário</button>
+      <button class="nav-btn" data-section="theories">Teorias dos Fãs</button>
+      <button class="nav-btn" data-section="manhua">História do Mangá</button>
+      <button class="nav-btn" data-section="quiz">Quiz</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section active">
+      <div class="hero">
+        <h2>Bem-vindo à Wiki do Louco</h2>
+        <p>Explore o universo de <em>Lord of the Mysteries</em>: personagens, as 22 trilhas, divindades, Anjos Exteriores, organizações, glossário, teorias dos fãs e quiz aleatório.</p>
+        <div class="stats">
+          <div class="stat"><span id="stat-paths">0</span><small>Trilhas</small></div>
+          <div class="stat"><span id="stat-deities">0</span><small>Divindades</small></div>
+          <div class="stat"><span id="stat-outer">0</span><small>Anjos Exteriores</small></div>
+          <div class="stat"><span id="stat-quiz">0</span><small>Perguntas</small></div>
+        </div>
+        <p class="api-note">📡 Conteúdo curado + busca dinâmica na API oficial do Fandom.</p>
+      </div>
+    </section>
+
+    <section id="characters" class="section">
+      <h2>Personagens</h2>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Buscar na API do Fandom... (ex.: Klein, Amon)">
+        <button id="search-btn">Buscar na API</button>
+        <button id="clear-btn">Limpar</button>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="protagonists">Protagonistas</button>
+        <button class="tab-btn" data-tab="villains">Vilões</button>
+        <button class="tab-btn" data-tab="secondary">Secundários</button>
+      </div>
+      <div id="loading" class="hidden">Carregando...</div>
+      <div id="character-list" class="character-grid"></div>
+      <div id="character-detail" class="detail-panel hidden"></div>
+    </section>
+
+    <section id="pathways" class="section">
+      <h2>As 22 Trilhas de Beyonder</h2>
+      <p class="section-note">Sequências da 9 (mais baixa) até a 0 (divindade). Atuação para digerir a poção e link para a wiki oficial.</p>
+      <div id="pathway-list" class="pathway-grid"></div>
+    </section>
+
+    <section id="deities" class="section">
+      <h2>Divindades Ortodoxas</h2>
+      <p class="section-note">As 7 igrejas principais. Conteúdo baseado na wiki oficial.</p>
+      <div id="deity-list" class="deity-grid"></div>
+    </section>
+
+    <section id="outer" class="section">
+      <h2>Anjos Exteriores (Outer Deities)</h2>
+      <p class="section-note">Entidades cósmicas fora do mundo conhecido.</p>
+      <div id="outer-list" class="deity-grid"></div>
+    </section>
+
+    <section id="organizations" class="section">
+      <h2>Organizações</h2>
+      <div id="org-list" class="org-list"></div>
+    </section>
+
+    <section id="glossary" class="section">
+      <h2>Glossário</h2>
+      <div class="search-box">
+        <input type="text" id="glossary-search" placeholder="Buscar termo...">
+      </div>
+      <div id="glossary-list" class="glossary-list"></div>
+    </section>
+
+    <section id="theories" class="section">
+      <h2>Teorias dos Fãs</h2>
+      <p class="section-note">Interpretações e discussões criadas pela comunidade. Não são canon oficial.</p>
+      <div id="fan-theories"></div>
+    </section>
+
+    <section id="manhua" class="section">
+      <h2>História do Mangá/Anime</h2>
+      <div id="manhua-history"></div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Quiz — Você conhece Lord of the Mysteries?</h2>
+      <p class="section-note">A cada partida, 8 perguntas aleatórias do banco de dados da wiki.</p>
+      <div id="quiz-container">
+        <div id="quiz-progress">Pergunta <span id="current-q">1</span> de <span id="total-q">8</span></div>
+        <div id="question-text"></div>
+        <div id="options-container"></div>
+        <div id="quiz-feedback" class="hidden"></div>
+        <button id="next-btn" class="hidden">Próxima</button>
+        <button id="restart-btn" class="hidden">Jogar novamente</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto acadêmico — API: Fandom MediaWiki API | Lord of the Mysteries © Cuttlefish That Loves Diving</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
